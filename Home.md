@@ -31,8 +31,8 @@ Download the BitcoinPlus Wallet and get started today. Install the Android Walle
 https://www.bitcoinplus.org/wallet.php
 
 
-[img]https://www.bitcoinplus.org/sites/default/files/specs1.png?fid=128[/img]
+![](https://www.bitcoinplus.org/sites/default/files/specs1.png?fid=128)
 
-[img]https://www.bitcoinplus.org/sites/default/files/specs2.png?fid=13[/img]
+![](https://www.bitcoinplus.org/sites/default/files/specs2.png?fid=13)
 
 Block explorers 1)https://block.bitcoinplus.org/ 2)https://blockexperts.com/xbc
