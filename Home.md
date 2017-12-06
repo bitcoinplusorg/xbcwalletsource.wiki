@@ -3,11 +3,14 @@
 
 BitcoinPlus - The Alternative Cryptocurrency
 
+
 BitcoinPlus also known by its ticker - XBC, is an alternative Cryptocurrency with a Modern and Efficient working wallet. XBC has a low start supply with a Maximum Total of 1 Million Coins. BitcoinPlus Coins are generated through Proof of Stake. Less than 100,000 coins are currently in circulation. 
+
 
 Modern and Efficient Wallet
 
 XBC is an alternative Cryptocurrency with a modern and efficient working wallet. Designed for the normal guy in the street. Not your Tech Nerd !
+
 
 Built in Privacy using TOR
 
